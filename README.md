@@ -29,7 +29,7 @@ I have made this app which helps job seekers, students, and freelancers quickly:
 
 ---
 
-## 📦 Tech Stac
+## 📦 Tech Stack
 
 - Programming: Python 3.
 - Streamlit.
